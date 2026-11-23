@@ -1,0 +1,3 @@
+import { Store, Monitor, Pencil, Flag } from 'lucide-react';
+const items = [{name:'Ecommerce',Icon:Store},{name:'Web Design',Icon:Monitor},{name:'Copywriting',Icon:Pencil},{name:'Management',Icon:Flag}];
+export function Projects() { return <section className="section projects-inner" id="projeler"><h2>What I Do<span>.</span></h2><div className="project-grid">{items.map(({name,Icon}) => <article key={name}><Icon size={38} strokeWidth={1.2}/><h3>{name}</h3><p>Pellentesque pellentesque, ipsum sit amet auctor accumsan, odio tortor bibendum massa, sit amet ultricies ex lectus scelerisque nibh. Ut non sodales.</p></article>)}</div></section>; }
